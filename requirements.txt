@@ -1,0 +1,5 @@
+google-genai>=1.50
+requests
+markdownify
+beautifulsoup4
+python-dotenv
