@@ -28,7 +28,9 @@ Docker: `docker build -t kb-sync . && docker run --rm -e GEMINI_API_KEY=... kb-s
 Created in Google AI Studio with the required system prompt and the File Search store attached.
 
 ## Daily job
-GitHub Actions (`.github/workflows/daily.yml`) builds the Docker image and runs it every day at 02:00 UTC. Logs: `<ADD LINK TO ACTIONS RUN>`
+Not deployed. `.github/workflows/daily.yml` is ready to build the Docker image and run it every day at 02:00 UTC, but the GitHub account hosting this repo has Actions blocked by a billing lock, so no scheduled run exists yet. The image itself is the deployable unit (`docker run -e GEMINI_API_KEY=... kb-sync` runs once and exits).
+
+Last full run (local), the delta check on the second run: `added=1 updated=0 skipped=397 removed=0 failed=0`. The first run uploaded 392 files (~1,100 estimated chunks).
 
 ## Sample answer
 `<ADD SCREENSHOT: "How do I add a YouTube video?" with cited Article URLs>`
